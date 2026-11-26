@@ -12,8 +12,7 @@ A front-end recreation of the Spotify interface, built with HTML and CSS to prac
 
 ## Screenshot
 
-<!-- Take a screenshot, save it as docs/screenshot.png, then uncomment: -->
-<!-- ![Spotify Web Player — layout clone](docs/screenshot.png) -->
+![Spotify Web Player — layout clone](docs/screenshot.png)
 
 ## What it covers
 
